@@ -1,0 +1,7 @@
+# Default owner for everything
+* @NX1X
+
+# Security-sensitive areas
+/.github/          @NX1X
+/SECURITY.md       @NX1X
+/LICENSE           @NX1X
